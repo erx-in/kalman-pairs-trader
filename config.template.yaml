@@ -1,0 +1,8 @@
+host: api.coinbase.com
+max_samples: 350
+auth:
+  key_name: your-api-key-name-here
+  key_secret: |
+    -----BEGIN EC PRIVATE KEY-----
+    Your-Private-Key-Here
+    -----END EC PRIVATE KEY-----
